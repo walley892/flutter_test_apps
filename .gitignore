@@ -1,0 +1,110 @@
+# Root .gitignore for a collection of Flutter apps (one per subdirectory).
+#
+# Each app normally carries its own .gitignore files from `flutter create`
+# (root + per-platform). These rules are a repo-wide safety net so that apps
+# missing those files, or copied in from elsewhere, still don't leak build
+# output, caches, or machine-specific files. Patterns here are deliberately
+# unanchored so they apply inside every app directory.
+
+# ---------------------------------------------------------------------------
+# OS / editor cruft
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.history
+.atom/
+.svn/
+
+# IntelliJ / Android Studio
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code: launch configs can be useful to share; uncomment to ignore.
+#.vscode/
+
+# ---------------------------------------------------------------------------
+# Dart / Flutter
+# ---------------------------------------------------------------------------
+.dart_tool/
+.packages
+.pub/
+.pub-cache/
+.flutter-plugins
+.flutter-plugins-dependencies
+.widget_preview/
+migrate_working_dir/
+build/
+coverage/
+doc/api/
+*.log
+*.class
+*.pyc
+
+# Symbolication / obfuscation output
+app.*.symbols
+app.*.map.json
+
+# ---------------------------------------------------------------------------
+# Android
+# ---------------------------------------------------------------------------
+.gradle/
+.kotlin/
+.cxx/
+.externalNativeBuild/
+local.properties
+gradle-wrapper.jar
+**/android/captures/
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+**/android/gradlew
+**/android/gradlew.bat
+GeneratedPluginRegistrant.java
+GeneratedPluginRegistrant.kt
+# Signing secrets
+key.properties
+*.jks
+*.keystore
+
+# ---------------------------------------------------------------------------
+# iOS / macOS (Xcode, CocoaPods, SwiftPM)
+# ---------------------------------------------------------------------------
+xcuserdata/
+DerivedData/
+*.mode1v3
+*.mode2v3
+*.pbxuser
+*.perspectivev3
+*.moved-aside
+Pods/
+.symlinks/
+.build/
+.swiftpm/
+**/Flutter/ephemeral/
+**/Flutter/Flutter.framework
+**/Flutter/Flutter.podspec
+**/Flutter/Generated.xcconfig
+**/Flutter/App.framework
+**/Flutter/flutter_export_environment.sh
+**/Flutter/.last_build_id
+**/Flutter/GeneratedPluginRegistrant.swift
+GeneratedPluginRegistrant.h
+GeneratedPluginRegistrant.m
+ServiceDefinitions.json
+
+# ---------------------------------------------------------------------------
+# Linux / Windows desktop
+# ---------------------------------------------------------------------------
+**/linux/flutter/ephemeral/
+**/windows/flutter/ephemeral/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+x86/
+x64/
